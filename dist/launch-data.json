@@ -1,0 +1,124 @@
+{
+  "models": [
+    {
+      "name": "Pages web locales · VOLT",
+      "speed": "1–4 semaines",
+      "automation": "Création par tes soins ; organisation IA à préparer",
+      "economy": "4 ventes × 250 € = 1 000 € de CA",
+      "friction": "Trouver quatre clients ; livrer un périmètre limité",
+      "score": [
+        5,
+        5,
+        4,
+        3
+      ],
+      "total": 4.5
+    },
+    {
+      "name": "Automatisations B2B",
+      "speed": "2–6 semaines",
+      "automation": "Exécution élevée après intégration ; suivi technique",
+      "economy": "2 installations × 500 € = 1 000 € de CA",
+      "friction": "Accès clients, API, tests et maintenance",
+      "score": [
+        4,
+        3,
+        3,
+        4
+      ],
+      "total": 3.55
+    },
+    {
+      "name": "Kits et modèles numériques",
+      "speed": "2–8 semaines ou davantage",
+      "automation": "Paiement et livraison très automatisables",
+      "economy": "35 ventes × 29 € = 1 015 € de CA",
+      "friction": "Audience, différenciation et frais de plateforme",
+      "score": [
+        2,
+        5,
+        5,
+        3
+      ],
+      "total": 3.5
+    },
+    {
+      "name": "Micro-SaaS de niche",
+      "speed": "1–3 mois ou davantage",
+      "automation": "Usage et facturation ; assistance à prévoir",
+      "economy": "35 abonnés × 29 € = 1 015 € de CA mensuel",
+      "friction": "Produit fiable, acquisition, fidélisation",
+      "score": [
+        2,
+        2,
+        4,
+        4
+      ],
+      "total": 2.7
+    },
+    {
+      "name": "Impression à la demande",
+      "speed": "2–8 semaines ou davantage",
+      "automation": "Fabrication et expédition chez le partenaire",
+      "economy": "Avec 8 € de contribution par vente : 125 ventes pour 1 000 €",
+      "friction": "Coûts physiques, retours, trafic et droits des visuels",
+      "score": [
+        2,
+        3,
+        4,
+        2
+      ],
+      "total": 2.65
+    },
+    {
+      "name": "Contenus et affiliation",
+      "speed": "Plusieurs mois sans audience",
+      "automation": "Recherche et rédaction ; contrôle éditorial",
+      "economy": "Commissions variables, dépendantes du trafic",
+      "friction": "Audience, confiance et règles de monétisation",
+      "score": [
+        1,
+        4,
+        3,
+        2
+      ],
+      "total": 2.3
+    }
+  ],
+  "leads": [],
+  "demos": [
+    {
+      "slug": "boutique",
+      "business": "La Seconde Pièce · Démonstration",
+      "job": "Boutique de vêtements",
+      "city": "Villefranche-sur-Saône",
+      "tagline": "Une nouvelle histoire pour chaque pièce.",
+      "about": "Exemple fictif de page vitrine pour une boutique de prêt-à-porter. Présentez vos univers, votre sélection et la façon de vous rendre visite. Les produits, horaires et coordonnées seront renseignés à partir du brief réel.",
+      "services": "Prêt-à-porter de seconde main\nSélection de pièces neuves\nDécouverte des collections en boutique",
+      "color": "#765044",
+      "mode": "draft"
+    },
+    {
+      "slug": "couture",
+      "business": "Fil & Forme · Démonstration",
+      "job": "Couture et retouches",
+      "city": "Lyon et environs",
+      "tagline": "Le vêtement change. Le plaisir de le porter reste.",
+      "about": "Exemple fictif pour un atelier de couture. Une page simple pour expliquer les retouches proposées, la zone et les éléments à préparer avant une demande. Les prestations restent à valider avec le professionnel.",
+      "services": "Ourlets et ajustements\nRéparation de vêtements\nAdaptation et transformation",
+      "color": "#675282",
+      "mode": "draft"
+    },
+    {
+      "slug": "nettoyage",
+      "business": "Clair Atelier · Démonstration",
+      "job": "Nettoyage à domicile",
+      "city": "Lyon et environs",
+      "tagline": "Un intérieur prêt pour la suite.",
+      "about": "Exemple fictif de présentation pour une activité de nettoyage. Expliquez les interventions proposées et invitez les visiteurs à préciser le lieu, la surface et leur besoin avant tout devis. Aucun résultat technique n’est promis.",
+      "services": "Entretien de logements\nNettoyage de bureaux\nRemise en état avant emménagement",
+      "color": "#2c6d65",
+      "mode": "draft"
+    }
+  ]
+}

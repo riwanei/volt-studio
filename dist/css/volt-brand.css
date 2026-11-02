@@ -1,0 +1,9 @@
+/* VOLT - logo transparent partage. */
+:root{--volt-gold:#ffc447;--volt-cream:#f7f0e6}
+.volt-brand{display:inline-flex;align-items:center;justify-content:center;background:transparent;text-decoration:none;line-height:0;padding:0;border-radius:0}
+.volt-brand__logo{display:block;width:clamp(145px,28vw,350px);aspect-ratio:1672/940;background:url('../assets/logo-volt-horizontal.webp') center/contain no-repeat}
+.brand.volt-brand{display:flex;width:100%;max-width:220px;letter-spacing:normal}
+.brand .volt-brand__logo{width:100%}
+.volt-footer-logo{width:110px;height:auto;vertical-align:middle}
+@media(max-width:720px){.brand.volt-brand{max-width:160px}}
+@media(prefers-reduced-motion:no-preference){.volt-brand{transition:filter 160ms ease}.volt-brand:hover{filter:brightness(1.12)}}
